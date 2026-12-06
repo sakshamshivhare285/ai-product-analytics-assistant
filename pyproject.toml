@@ -1,0 +1,21 @@
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ai-product-analytics-assistant"
+version = "0.1.0"
+description = "AI-powered product analytics assistant for OTT platforms"
+requires-python = ">=3.12"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/app"]
+
+
+[tool.ruff]
+extend-exclude = ["._*", "**/._*"]
+
+[tool.ruff.lint]
+ignore = ["EXE002"]
+

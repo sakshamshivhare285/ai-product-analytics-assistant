@@ -25,3 +25,5 @@ htmlcov/
 
 # Logs
 *.log
+# AppleDouble metadata files (exFAT/macOS)
+._*
