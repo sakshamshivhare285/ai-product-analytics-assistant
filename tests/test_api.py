@@ -70,7 +70,6 @@ def test_conversion_endpoint_returns_500_for_invalid_response(monkeypatch):
         invalid_conversion,
     )
 
-
     test_client = TestClient(
         app,
         raise_server_exceptions=False,
